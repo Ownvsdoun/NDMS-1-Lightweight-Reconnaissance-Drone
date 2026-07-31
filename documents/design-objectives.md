@@ -41,5 +41,6 @@
 	- Automatic takeoff/landing on any level surface
 + Data management:
 	- Transmit reconnaissance data (e.g., coordinates, altitude) periodically to a computer
+	- Show drone’s GPS location live on a digital computer map
 	- Highlight specific drone location on the computer at the press of a button on the controller 
 	- Record the duration of the mission and store the footage onboard
