@@ -26,3 +26,12 @@
 	- Component selection
 
 
+## Session 3 - 8/25 - 8 hours
++ Focus: 
+	- Researching drone component specifications and compatibility
++ Accomplishments: 
+	- Defined suitable and compatible component specifications and configurations in **Parts Specification** that will aid in component selection
++ Next Steps: 
+	- Component selection
+
+
