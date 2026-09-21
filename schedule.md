@@ -1,5 +1,5 @@
 # Progress Schedule #
-NDMS-1 is open-ended but leniently guides the following schedule (*Defined by the end of each month*): 
+NDMS-1 is open-ended but leniently follows the following schedule (*Defined in terms of the end of each month*). I do hope that NDMS-1 will progress quicker than this schedule. 
 ## 2026
 ---
 October: 
@@ -20,4 +20,4 @@ November: Finalize repo/demo
 
 (Achieved concept realization)
 
---> *A continuation to compete & present*
+--> *A continuation to partake, compete, and present in events & competitions*
